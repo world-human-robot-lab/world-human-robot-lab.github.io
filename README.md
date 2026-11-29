@@ -27,3 +27,7 @@ It's a plain static site with no build step. Edit the HTML files, then commit an
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
+
+## Brand
+
+Typography follows the [W&M typography guidelines](https://www.wm.edu/brand/visual-brand/typography/) for sites outside wm.edu: **Aleo** for headings and **Roboto** for body text (both from Google Fonts), with Georgia and Arial as fallbacks. Adelle is licensed for wm.edu only, so it isn't used here. Colors use W&M River Blue, Silver, and Gold alongside the lab green; all are defined at the top of `assets/css/style.css`.
