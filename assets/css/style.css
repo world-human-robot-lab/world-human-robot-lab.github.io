@@ -198,6 +198,7 @@ section.alt { background: var(--cream); border-top: 1px solid var(--gold-100); b
 .cta a:not(.btn) { color: var(--ink); font-weight: 700; }
 .cta ol { padding-left: 1.3em; }
 .cta ol li { margin-bottom: .5em; }
+.cta > :last-child { margin-bottom: 0; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--cream); border-top: 1px solid var(--gold-100); color: var(--muted); padding: 56px 0 28px; font-size: .95rem; }
