@@ -10,7 +10,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -22,7 +22,6 @@
       <nav aria-label="Main">
         <ul class="nav">
           <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="research.html">Research</a></li>
           <li><a href="people.html">People</a></li>
           <li><a href="publications.html">Publications</a></li>
           <li><a href="join.html">Join Us</a></li>
@@ -35,12 +34,11 @@
     <section class="hero">
       <div class="container">
         <div>
-          <p class="eyebrow">William &amp; Mary · Computer Science</p>
-          <h1>Robots that connect people with the world.
-            <span class="who"><b>W</b>orld, <b>H</b>uman &amp; R<b>o</b>bot Laboratory</span>
-          </h1>
+          <span class="pill"><span class="dot" aria-hidden="true"></span>William &amp; Mary · Computer Science</span>
+          <h1>Robots that <span class="accent">connect people</span> with the world.</h1>
+          <p class="who"><b>W</b>orld, <b>H</b>uman &amp; R<b>o</b>bot Laboratory</p>
           <p class="lead">We design and study intelligent robots that support people's inclusive and meaningful engagement with the world: robots that create personal, social, and leisure experiences in public spaces, especially for people with accessibility needs.</p>
-          <a class="btn btn-primary" href="research.html">Explore our research</a>
+          <a class="btn btn-primary" href="#research">Explore our research</a>
           <a class="btn btn-ghost" href="join.html">Join the lab</a>
         </div>
         <div class="hero-art">
@@ -49,10 +47,13 @@
       </div>
     </section>
 
-    <section>
+    <section id="research">
       <div class="container">
-        <h2>What we work on</h2>
-        <hr class="rule">
+        <div class="section-head">
+          <span class="label">Research</span>
+          <h2>What we work on</h2>
+          <p>We build and study robots, agents, and interfaces, and we design them together with the communities who will use them.</p>
+        </div>
         <div class="grid grid-3">
           <article class="card">
             <div class="icon" aria-hidden="true">
@@ -81,10 +82,10 @@
 
     <section class="alt">
       <div class="container">
-        <div class="section-title">
+        <div class="section-head">
+          <span class="label">Updates</span>
           <h2>News</h2>
         </div>
-        <hr class="rule">
         <ul class="news">
           <li><time datetime="2026-11">Nov 2026</time><span>We are recruiting PhD students to start in Fall 2027, as well as W&amp;M undergraduate researchers. <a href="join.html">Learn how to join →</a></span></li>
           <li><time datetime="2026-08">Aug 2026</time><span>The Who Lab opens in the Department of Computer Science at William &amp; Mary!</span></li>
@@ -97,10 +98,10 @@
 
     <section>
       <div class="container">
-        <div class="callout">
-          <h3>Interested in human-robot interaction?</h3>
+        <div class="cta">
+          <h2>Interested in human-robot interaction?</h2>
           <p>We're looking for curious, kind people who want to build robots and study how people experience them. Backgrounds in CS, robotics, design, psychology, and related fields are all welcome.</p>
-          <a class="btn btn-primary" href="join.html">Opportunities</a>
+          <a class="btn btn-primary" href="join.html">See opportunities →</a>
         </div>
       </div>
     </section>
@@ -116,8 +117,7 @@
         <div>
           <h2>Explore</h2>
           <ul>
-            <li><a href="research.html">Research</a></li>
-            <li><a href="people.html">People</a></li>
+              <li><a href="people.html">People</a></li>
             <li><a href="publications.html">Publications</a></li>
             <li><a href="join.html">Join Us</a></li>
           </ul>
