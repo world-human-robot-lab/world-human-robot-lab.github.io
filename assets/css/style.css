@@ -185,6 +185,14 @@ section.alt { background: var(--cream); border-top: 1px solid var(--gold-100); b
 .filters button[aria-pressed="true"] { background: var(--green); color: var(--ink); }
 
 /* ---------- Join / CTA ---------- */
+.values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+.value { display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-sm); }
+.value h3 { font-size: 18px; line-height: 24px; margin: 2px 0 4px; }
+.value p { margin: 0; font-size: 15px; line-height: 22px; color: var(--muted); }
+.value .icon { flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--green-50); color: var(--green-700); border: 1px solid var(--green-100); }
+.value .icon svg { width: 22px; height: 22px; }
+.value .icon.blue { background: var(--blue-50); color: var(--blue-700); border-color: var(--blue-100); }
+.value .icon.gold { background: var(--gold-50); color: var(--gold-700); border-color: var(--gold-100); }
 .cta { position: relative; overflow: hidden; border-radius: 28px; padding: 56px; background: linear-gradient(135deg, #6ac899, #6dbcaa 55%, var(--blue)); color: var(--ink); }
 .cta h2 { color: var(--ink); }
 .cta p { max-width: 40em; font-size: 1.08rem; }
@@ -209,7 +217,7 @@ section.alt { background: var(--cream); border-top: 1px solid var(--gold-100); b
   .hero { padding: 64px 0 72px; }
   .hero .container, .pi { grid-template-columns: 1fr; gap: 32px; }
   .hero-art { order: -1; max-width: 260px; }
-  .grid-3, .grid-2, .footer-grid { grid-template-columns: 1fr; }
+  .grid-3, .grid-2, .footer-grid, .values { grid-template-columns: 1fr; }
   .pi { padding: 28px; }
   .pi .avatar { max-width: 220px; }
   .cta { padding: 36px 28px; }
