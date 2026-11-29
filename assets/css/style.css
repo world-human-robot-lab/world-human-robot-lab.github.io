@@ -1,11 +1,11 @@
 /* Who Lab — World, Human & Robot Laboratory
    Light-green palette. Colors are all defined here; change them in one place. */
 :root {
-  --green: #34c47c;        /* main brand green (fills, accents) */
-  --green-600: #22a565;    /* hover for fills */
-  --green-700: #1b7a50;    /* green text & links (WCAG AA on white) */
-  --green-50: #effaf4;
-  --green-100: #d7f3e4;
+  --green: #5fb48a;        /* main brand green (fills, accents) */
+  --green-600: #4d9d75;    /* hover for fills */
+  --green-700: #2e6b4d;    /* green text & links (WCAG AA on white) */
+  --green-50: #f2f8f5;
+  --green-100: #dbebe3;
   --ink: #0d2b1f;          /* headings, text on green buttons */
   --text: #24352e;
   --muted: #5d6e67;
@@ -63,7 +63,7 @@ p { margin: 0 0 1em; }
 /* ---------- Buttons & pills ---------- */
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 26px; border-radius: 999px; font-weight: 700; font-size: .98rem; text-decoration: none; margin: 6px 10px 6px 0; border: 1.5px solid transparent; transition: transform .15s, box-shadow .15s, background .15s; }
 .btn:hover { transform: translateY(-2px); }
-.btn-primary { background: var(--green); color: var(--ink); box-shadow: 0 8px 20px rgba(52, 196, 124, .35); }
+.btn-primary { background: var(--green); color: var(--ink); box-shadow: 0 8px 20px rgba(95, 180, 138, .35); }
 .btn-primary:hover { background: var(--green-600); color: var(--ink); }
 .btn-ghost { background: #fff; color: var(--ink); border-color: var(--line); }
 .btn-ghost:hover { border-color: var(--green); color: var(--ink); }
@@ -77,12 +77,12 @@ p { margin: 0 0 1em; }
 .hero {
   position: relative; overflow: hidden; padding: 96px 0 104px;
   background:
-    radial-gradient(600px 400px at 85% 20%, rgba(52, 196, 124, .22), transparent 70%),
+    radial-gradient(600px 400px at 85% 20%, rgba(95, 180, 138, .22), transparent 70%),
     linear-gradient(180deg, var(--green-50) 0%, #fff 100%);
 }
 .hero .container { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: center; }
 .hero h1 { margin-bottom: .35em; }
-.hero h1 .accent { background: linear-gradient(90deg, #1b7a50, #22a565); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero h1 .accent { background: linear-gradient(90deg, #2e6b4d, #418b66); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .hero .who { font-size: 1.05rem; font-weight: 600; color: var(--muted); margin-bottom: 1.2em; }
 .hero .who b { color: var(--green-700); font-weight: 800; }
 .hero .lead { font-size: 1.15rem; color: var(--muted); max-width: 36em; margin-bottom: 1.6em; }
@@ -93,7 +93,7 @@ p { margin: 0 0 1em; }
 @keyframes morph { 0%, 100% { border-radius: 42% 58% 55% 45% / 48% 42% 58% 52%; } 50% { border-radius: 55% 45% 42% 58% / 56% 52% 48% 44%; } }
 
 /* ---------- Page header (inner pages) ---------- */
-.page-head { padding: 80px 0 40px; background: radial-gradient(500px 300px at 90% 0%, rgba(52, 196, 124, .20), transparent 70%), linear-gradient(180deg, var(--green-50), #fff); }
+.page-head { padding: 80px 0 40px; background: radial-gradient(500px 300px at 90% 0%, rgba(95, 180, 138, .20), transparent 70%), linear-gradient(180deg, var(--green-50), #fff); }
 .page-head h1 { margin-bottom: .3em; }
 .page-head p { color: var(--muted); font-size: 1.15rem; max-width: 44em; margin: 0; }
 .page-head + section { padding-top: 40px; }
@@ -152,7 +152,7 @@ section.alt { background: var(--bg-soft); border-top: 1px solid var(--line); bor
 .filters button[aria-pressed="true"] { background: var(--green); color: var(--ink); }
 
 /* ---------- Join / CTA ---------- */
-.cta { position: relative; overflow: hidden; border-radius: 28px; padding: 56px; background: radial-gradient(400px 260px at 100% 0%, rgba(255, 255, 255, .35), transparent 70%), linear-gradient(135deg, #3fd08a, #26ad6b); color: var(--ink); }
+.cta { position: relative; overflow: hidden; border-radius: 28px; padding: 56px; background: radial-gradient(400px 260px at 100% 0%, rgba(255, 255, 255, .35), transparent 70%), linear-gradient(135deg, #72c099, #51a47a); color: var(--ink); }
 .cta h2 { color: var(--ink); }
 .cta p { max-width: 40em; font-size: 1.08rem; }
 .cta .btn-primary { background: var(--ink); color: #fff; box-shadow: none; }
